@@ -1,0 +1,46 @@
+[project]
+name = "ai-investment-financial-research"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "BHARATH KRISHNAN.S", email = "shirs.bharathkrishnan@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fpdf2>=2.8.7",
+    "google-api-python-client>=2.198.0",
+    "google-auth>=2.56.3",
+    "google-auth-httplib2>=0.4.1",
+    "google-auth-oauthlib>=1.4.0",
+    "langchain>=1.3.14",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.5.3",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=1.4.2",
+    "openai>=2.53.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.15.0",
+    "pypdf>=6.15.0",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.7.0",
+    "streamlit>=1.61.1",
+    "tavily-python>=0.7.27",
+    "wikipedia>=1.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["config", "agents", "chains", "memory", "models", "rag", "services", "tools", "ui"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "pytest-mock>=3.15.1",
+]

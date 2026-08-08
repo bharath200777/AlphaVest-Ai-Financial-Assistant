@@ -1,0 +1,44 @@
+# AI Investment & Financial Research Assistant
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data directories
+data/chroma_db/
+data/sqlite/
+data/uploads/
+
+# Google OAuth tokens
+token.json
+credentials.json
+
+# Test / Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
